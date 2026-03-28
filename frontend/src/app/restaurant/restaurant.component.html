@@ -1,0 +1,13 @@
+<h2>Restaurant</h2>
+
+<div *ngFor="let order of orders">
+  <p>
+    {{ order.item }} - <b>{{ order.status }}</b>
+  </p>
+
+  <button (click)="updateStatus(order.id, 'PREPARING')">Preparing</button>
+  <button (click)="updateStatus(order.id, 'COMPLETED')">Completed</button>
+  <button (click)="updateStatus(order.id, 'DELIVERED')">Delivered</button>
+
+  <hr>
+</div>

@@ -1,0 +1,12 @@
+<h2>Customer</h2>
+
+<input [(ngModel)]="item" placeholder="Enter food name" />
+<button (click)="createOrder()">Order Food</button>
+
+<hr>
+
+<div *ngFor="let order of orders">
+  <p>
+    {{ order.item }} - <b>{{ order.status }}</b>
+  </p>
+</div>
